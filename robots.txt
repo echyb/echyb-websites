@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://echyb.com/sitemap.xml

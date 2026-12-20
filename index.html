@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <title>ECHYB — 3D CAD Tasarım, FEA/CFD Analiz ve Mühendislik Yazılımları</title>
+  <meta name="description" content="Echyb; 3D CAD modelleme, ANSYS FEA ve CFD mühendislik analizleri (CATIA, Siemens NX, SOLIDWORKS, AutoCAD) ve özel CAD API mühendislik yazılımları geliştirir." />
+  <link rel="canonical" href="https://echyb.com/" />
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://echyb.com/" />
+  <meta property="og:site_name" content="ECHYB" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="ECHYB — 3D CAD Tasarım, FEA/CFD Analiz ve Mühendislik Yazılımları" />
+  <meta property="og:description" content="3D CAD modelleme, ANSYS tabanlı FEA ve CFD mühendislik analizleri ile özel CAD API otomasyon ve mühendislik yazılımları." />
+  <meta property="og:image" content="https://echyb.com/assets/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ECHYB 3D CAD Tasarım, FEA/CFD Analiz ve Mühendislik Yazılımları" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ECHYB — 3D CAD Tasarım, FEA/CFD Analiz ve Mühendislik Yazılımları" />
+  <meta name="twitter:description" content="3D CAD modelleme, ANSYS FEA/CFD analizleri ve özel CAD API mühendislik yazılımları." />
+  <meta name="twitter:image" content="https://echyb.com/assets/og-preview.jpg" />
+
+  <link rel="preload" as="image" href="assets/real-jet-cutaway.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/echyb-favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css?v=20261220" />
+
+  <!-- Structured Data (SEO: ProfessionalService + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "ECHYB Mühendislik & Yazılım",
+        "url": "https://echyb.com/",
+        "logo": "https://echyb.com/assets/echyb-logo.png",
+        "image": "https://echyb.com/assets/og-preview.jpg",
+        "email": "echyb@echyb.com",
+        "description": "3D CAD modelleme, ANSYS tabanlı FEA ve CFD mühendislik analizleri ve özel CAD API mühendislik yazılımları.",
+        "areaServed": ["TR", "Worldwide"],
+        "serviceType": [
+          "3D CAD Modeling",
+          "FEA Structural and Thermal Analysis",
+          "CFD Fluid Dynamics Simulation",
+          "CAD API Automation and Engineering Software"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Gizlilik (NDA) ve fikri mülkiyet (IP) nasıl korunuyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "İlk teknik dosya paylaşımından önce karşılıklı Gizlilik Sözleşmesi (Mutual NDA) imzalanır. Tüm CAD modelleri ve analiz verileri üçüncü taraflarla paylaşılmaz ve proje sonunda talebiniz üzerine kalıcı olarak silinir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tipik 3D CAD, FEA veya CFD projelerinin teslim süresi nedir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standart parça modelleme veya tekil yapısal/akış analizleri temiz CAD alımından itibaren ortalama 3–10 iş günü sürer. Çoklu optimizasyon veya özel CAD API yazılımları kilometre taşlı takvimle planlanır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bir analiz veya tasarım projesine başlamak için hangi veriler gerekir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mevcut 3D CAD geometrisi (STEP, IGES, Parasolid veya native format), malzeme bilgisi, çalışma yükleri/sıcaklık/akış sınır koşulları ve hedef tasarım kriterleri yeterlidir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mevcut CAD/PLM yazılım ortamımıza uyum sağlıyor musunuz?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. CATIA, Siemens NX, SOLIDWORKS, AutoCAD ve ANSYS ortamlarında doğrudan native veya STEP/Parasolid nötr formatlarla çalışarak kurum içi süreçlerinize entegre teslimat yapıyoruz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Fiziksel imalat veya prototip üretimi de yapıyor musunuz?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Fiziksel imalat yerine tüm mühendislik kaynağımızı 3D CAD tasarım, FEA/CFD sayısal doğrulama, ISO/GD&T teknik resim paketleri ve özel mühendislik yazılımlarına odaklıyoruz."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#top" class="skip-link" data-i18n="a11y.skip">İçeriğe Atla</a>
+
+  <!-- ======================================================================
+       FIXED HEADER (Transparent -> #171717 Scrolled)
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container-large header-row">
+      <a href="#top" class="brand" aria-label="Echyb Ana Sayfa">
+        <img src="assets/echyb-logo.png" alt="ECHYB" class="brand-logo" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana Menü">
+        <a href="#hakkimizda" class="nav-link" data-i18n="nav.about">Kurumsal</a>
+        <a href="#cozumler" class="nav-link" data-i18n="nav.solutions">Çözümlerimiz</a>
+        <a href="#laboratuvar" class="nav-link" data-i18n="nav.lab">3D Simülasyon</a>
+        <a href="#surec" class="nav-link" data-i18n="nav.process">Çıktılar &amp; Süreç</a>
+        <a href="#iletisim" class="nav-link" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="header-utils">
+        <a href="#iletisim" class="header-cta" data-i18n="solutions.cta">Teklif Al</a>
+        <button type="button" class="lang-link" id="langToggle" aria-label="Dil Değiştir">EN</button>
+        <button type="button" class="mobile-menu-btn" id="drawerToggle" aria-label="Menü">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <div class="drawer-top">
+      <img src="assets/echyb-logo.png" alt="ECHYB" class="brand-logo drawer-logo" />
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Kapat">×</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobil Menü">
+      <a href="#hakkimizda" data-i18n="nav.about">Kurumsal</a>
+      <a href="#cozumler" data-i18n="nav.solutions">Çözümlerimiz</a>
+      <a href="#laboratuvar" data-i18n="nav.lab">3D Simülasyon</a>
+      <a href="#surec" data-i18n="nav.process">Çıktılar &amp; Süreç</a>
+      <a href="#iletisim" data-i18n="nav.contact">İletişim</a>
+    </nav>
+    <div class="drawer-footer">
+      <button type="button" class="drawer-lang active" data-lang="tr">TR</button>
+      <button type="button" class="drawer-lang" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ====================================================================
+         1. HERO SHOWCASE
+         ==================================================================== -->
+    <section class="hero-promo" id="heroSection">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide active" data-slide="0">
+          <div class="hero-media" style="background-image: url('assets/real-jet-cutaway.webp');"></div>
+        </div>
+        <div class="hero-slide" data-slide="1">
+          <div class="hero-media" style="background-image: url('assets/hero-fea.webp');"></div>
+        </div>
+        <div class="hero-slide" data-slide="2">
+          <div class="hero-media" style="background-image: url('assets/hero-cfd.webp');"></div>
+        </div>
+        <div class="hero-slide" data-slide="3">
+          <div class="hero-media" style="background-image: url('assets/real-software-dark.webp');"></div>
+        </div>
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- Interactive Pulsing Technical Hotspot (Opens Left — Never Clipped) -->
+      <div class="hero-hotspot-wrap" id="heroHotspotWrap">
+        <button type="button" class="hotspot-dot" id="hotspotDot" aria-label="Teknik Detay" aria-expanded="false">
+          <span></span>
+        </button>
+        <div class="hotspot-card" id="hotspotCard">
+          <span class="hotspot-tag" id="hotspotTag">3D CAD MODELLEME</span>
+          <strong id="hotspotTitle">CATIA · Siemens NX · SOLIDWORKS</strong>
+          <p id="hotspotDesc">±0.01 mm GD&amp;T hassasiyetinde parametrik 3D parça ve montaj tasarımı.</p>
+        </div>
+      </div>
+
+      <div class="container-large hero-overlay">
+        <div class="hero-top">
+          <h1 class="hero-main-headline" data-i18n="hero.headline">
+            3D Tasarım, Mühendislik Analizi<br />ve Yazılım Çözümleri
+          </h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-slide-copy">
+            <h2 class="hero-slide-title" id="heroSlideTitle">3D Tasarım &amp; CAD Modelleme</h2>
+            <p class="hero-slide-desc" id="heroSlideDesc">
+              CATIA, Siemens NX, SOLIDWORKS ve AutoCAD ortamlarında parametrik 3D parça, montaj tasarımı ve ISO/GD&amp;T teknik dokümantasyon.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="heroExploreBtn" data-project-open="0">
+                <span data-i18n="hero.explore">İncele</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="9 6 15 12 9 18"/>
+                </svg>
+              </button>
+              <a href="#laboratuvar" class="btn-secondary">
+                <span data-i18n="hero.try3d">3D Simülasyon</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="9 6 15 12 9 18"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <a href="#hakkimizda" class="hero-skip">
+            <span data-i18n="hero.skip">ATLA</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right-Edge Floating Glassmorphic Vertical Pill -->
+      <div class="hero-glass-pill" role="tablist" aria-label="Mühendislik Alanları">
+        <button type="button" class="pill-btn active" data-slide="0" role="tab" aria-selected="true" title="3D CAD Modelleme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L21 7V17L12 22L3 17V7L12 2Z"/>
+            <path d="M12 22V12"/>
+            <path d="M21 7L12 12L3 7"/>
+          </svg>
+        </button>
+        <button type="button" class="pill-btn" data-slide="1" role="tab" aria-selected="false" title="FEA Yapısal Analiz">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polygon points="12 3 21 19 3 19 12 3"/>
+            <line x1="12" y1="3" x2="12" y2="19"/>
+            <line x1="7.5" y1="11" x2="16.5" y2="11"/>
+          </svg>
+        </button>
+        <button type="button" class="pill-btn" data-slide="2" role="tab" aria-selected="false" title="CFD Akışkanlar Analizi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 7C7 7 9 4 13 4C17 4 19 7 21 7"/>
+            <path d="M3 12C7 12 9 10 13 10C17 10 19 12 21 12"/>
+            <path d="M3 17C7 17 9 20 13 20C17 20 19 17 21 17"/>
+          </svg>
+        </button>
+        <button type="button" class="pill-btn" data-slide="3" role="tab" aria-selected="false" title="Mühendislik Yazılımı">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polyline points="16 18 22 12 16 6"/>
+            <polyline points="8 6 2 12 8 18"/>
+            <line x1="14" y1="4" x2="10" y2="20"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. HAKKIMIZDA
+         ==================================================================== -->
+    <section class="section-about" id="hakkimizda">
+      <div class="container-large about-inner">
+        <span class="rk-eyebrow" data-i18n="about.eyebrow">HAKKIMIZDA</span>
+        <p class="about-statement" id="aboutStatement" data-i18n="about.statement">
+          Echyb; 3D CAD modelleme, ANSYS tabanlı FEA ve CFD mühendislik analizleri ile özel mühendislik yazılımları alanında hizmet veren bir mühendislik firmasıdır. Tasarım ve sayısal doğrulama odaklı çalışır, fiziksel imalat yerine doğrudan teknik mühendislik çıktısı üretiriz.
+        </p>
+
+        <div class="about-metrics">
+          <div class="am-item">
+            <strong>±0.01 mm</strong>
+            <span data-i18n="about.m1">ISO / GD&amp;T Tasarım Hassasiyeti</span>
+          </div>
+          <div class="am-item">
+            <strong>FEA · CFD</strong>
+            <span data-i18n="about.m2">ANSYS Tabanlı Sayısal Analiz</span>
+          </div>
+          <div class="am-item">
+            <strong data-i18n="about.ndaVal">%100 NDA</strong>
+            <span data-i18n="about.m3">Gizlilik ve Veri Güvenliği</span>
+          </div>
+        </div>
+
+        <div class="sectors-grid" aria-label="Hizmet Verilen Sektörler">
+          <div class="sector-card">
+            <strong data-i18n="sec.0.t">Savunma &amp; Havacılık</strong>
+            <span data-i18n="sec.0.d">Türbomakine, yüksek sıcaklık alaşımları ve yapısal doğrulama</span>
+          </div>
+          <div class="sector-card">
+            <strong data-i18n="sec.1.t">Otomotiv &amp; E-Mobilite</strong>
+            <span data-i18n="sec.1.d">Batarya soğutma (CHT), şasi mukavemet ve topoloji optimizasyonu</span>
+          </div>
+          <div class="sector-card">
+            <strong data-i18n="sec.2.t">Enerji &amp; Türbomakine</strong>
+            <span data-i18n="sec.2.d">Isı değiştirici, pompa/fan CFD akış ve basınç kaybı analizi</span>
+          </div>
+          <div class="sector-card">
+            <strong data-i18n="sec.3.t">Endüstriyel Makine</strong>
+            <span data-i18n="sec.3.d">Karmaşık 3D montaj, ISO/GD&amp;T resim ve CAD API otomasyonu</span>
+          </div>
+        </div>
+
+        <div class="about-actions">
+          <a href="#cozumler" class="btn-secondary">
+            <span data-i18n="about.cta">Çözümlerimiz</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="9 6 15 12 9 18"/>
+            </svg>
+          </a>
+          <a href="capability-statement.html" class="btn-secondary">
+            <span data-i18n="about.capPdf">Yetkinlik Dosyası (PDF)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="9 6 15 12 9 18"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. ÇÖZÜMLERİMİZ — ASYMMETRIC BENTO GRID
+         ==================================================================== -->
+    <section class="section-solutions" id="cozumler">
+      <div class="container-large">
+        <div class="section-header-row">
+          <div>
+            <span class="rk-eyebrow" data-i18n="solutions.eyebrow">ÇÖZÜMLERİMİZ</span>
+            <h2 class="rk-section-title" data-i18n="solutions.title">Tasarım, Analiz ve Yazılım Hizmetleri</h2>
+          </div>
+          <a href="#iletisim" class="btn-secondary">
+            <span data-i18n="solutions.cta">Teklif Al</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="9 6 15 12 9 18"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-2" data-project-open="0" tabindex="0" role="button">
+            <img src="assets/real-turbine-stages.webp" alt="3D Tasarım ve CAD Modelleme" loading="lazy" decoding="async" />
+            <div class="bento-shade"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="frosted-pill" data-i18n="srv.0.pill">3D CAD MODELLEME</span>
+                <span class="bento-meta">CATIA · Siemens NX · SOLIDWORKS · AutoCAD</span>
+              </div>
+              <div class="bento-bottom">
+                <h3 data-i18n="srv.0.title">Parametrik 3D Tasarım, Montaj ve Teknik Resim</h3>
+                <p data-i18n="srv.0.desc">Mekanik sistemler ve karmaşık parçalar için 3D modelleme, yüzey tasarımı, tersine mühendislik ve ISO/GD&amp;T teknik dokümantasyon.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-1" data-project-open="1" tabindex="0" role="button">
+            <img src="assets/hero-fea.webp" alt="FEA Yapısal Analiz" loading="lazy" decoding="async" />
+            <div class="bento-shade"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="frosted-pill" data-i18n="srv.1.pill">FEA / CAE</span>
+                <span class="bento-meta">ANSYS Mechanical</span>
+              </div>
+              <div class="bento-bottom">
+                <h3 data-i18n="srv.1.title">Yapısal Mukavemet ve Topoloji Optimizasyonu</h3>
+                <p data-i18n="srv.1.desc">Statik, doğrusal olmayan kontak, yorulma, modal titreşim ve termal gerilme analizleri.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-1" data-project-open="2" tabindex="0" role="button">
+            <img src="assets/hero-cfd.webp" alt="CFD Akışkanlar Analizi" loading="lazy" decoding="async" />
+            <div class="bento-shade"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="frosted-pill" data-i18n="srv.2.pill">CFD ANALİZ</span>
+                <span class="bento-meta">ANSYS Fluent · CFX</span>
+              </div>
+              <div class="bento-bottom">
+                <h3 data-i18n="srv.2.title">Akışkanlar Dinamiği ve Isıl Yönetim</h3>
+                <p data-i18n="srv.2.desc">Aerodinamik, ısı değiştirici, türbomakine ve çok fazlı akış simülasyonları.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-2" data-project-open="3" tabindex="0" role="button">
+            <img src="assets/real-software-dark.webp" alt="Mühendislik Yazılımı ve CAD Otomasyonu" loading="lazy" decoding="async" />
+            <div class="bento-shade"></div>
+            <div class="bento-content">
+              <div class="bento-top">
+                <span class="frosted-pill" data-i18n="srv.3.pill">YAZILIM &amp; OTOMASYON</span>
+                <span class="bento-meta">Python · C# · CAD API · Web</span>
+              </div>
+              <div class="bento-bottom">
+                <h3 data-i18n="srv.3.title">CAD Otomasyonu ve Özel Mühendislik Yazılımları</h3>
+                <p data-i18n="srv.3.desc">SOLIDWORKS, Siemens NX ve CATIA için API eklentileri, otomatik BOM üretimi, hesaplama araçları ve kurumsal web yazılımları.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. ENTERPRISE CAE/CAD WORKBENCH (Compact, Mode-Aware, 100% Bilingual)
+         ==================================================================== -->
+    <section class="section-lab" id="laboratuvar">
+      <div class="container-large">
+        <div class="section-header-row lab-header-row">
+          <div>
+            <span class="rk-eyebrow" data-i18n="lab.eyebrow">3D SİMÜLASYON ORTAMI</span>
+            <h2 class="rk-section-title" data-i18n="lab.title">İnteraktif CAD, FEA, Termal ve CFD İnceleme</h2>
+          </div>
+
+          <!-- Model Switcher & Physics Mode Tabs -->
+          <div class="wb-top-controls">
+            <div class="wb-seg-group" role="group" aria-label="3D Model Seçimi">
+              <button type="button" class="wb-seg-btn active" data-model="turbine" data-i18n="lab.mTurbine">Aksiyel Türbin</button>
+              <button type="button" class="wb-seg-btn" data-model="bracket" data-i18n="lab.mBracket">Yapısal Braket</button>
+            </div>
+            <div class="lab-modes" role="tablist" aria-label="Simülasyon Modları">
+              <button class="lab-mode-btn active" data-mode="cad" role="tab" aria-selected="true" data-i18n="lab.modeCad">CAD Katı</button>
+              <button class="lab-mode-btn" data-mode="fea" role="tab" aria-selected="false" data-i18n="lab.modeFea">FEA Gerilme</button>
+              <button class="lab-mode-btn" data-mode="thermal" role="tab" aria-selected="false" data-i18n="lab.modeThermal">Termal (°C)</button>
+              <button class="lab-mode-btn" data-mode="cfd" role="tab" aria-selected="false" data-i18n="lab.modeCfd">CFD Akış</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Commercial CAE Workbench Frame -->
+        <div class="workbench-shell">
+
+          <!-- Top Workbench Command Ribbon -->
+          <div class="wb-ribbon">
+            <div class="wb-ribbon-left">
+              <span class="wb-status-dot"></span>
+              <span class="wb-session-id" id="wbSessionTitle">ECHYB CAE WORKBENCH · SOLVER READY</span>
+              <span class="wb-divider">|</span>
+              <span class="wb-mesh-meta" id="wbMeshMeta">Mesh: 1.84M Tet10 · Yakınsama: 1.0e-6</span>
+            </div>
+
+            <div class="wb-ribbon-right">
+              <div class="wb-cam-group" aria-label="Kamera Görünümleri">
+                <button type="button" class="wb-cam-btn active" data-cam="iso">ISO</button>
+                <button type="button" class="wb-cam-btn" data-cam="front">XY</button>
+                <button type="button" class="wb-cam-btn" data-cam="side">YZ</button>
+                <button type="button" class="wb-cam-btn" data-cam="top">XZ</button>
+              </div>
+              <div class="wb-zoom-group" aria-label="Yakınlaştırma">
+                <button type="button" class="wb-cam-btn" id="btnZoomIn" title="Yakınlaştır">+</button>
+                <button type="button" class="wb-cam-btn" id="btnZoomOut" title="Uzaklaştır">−</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Column Commercial CAE Workspace (Tree | WebGL Viewport | Solver Inspector) -->
+          <div class="wb-workspace">
+
+            <!-- Column 1: CAD Feature & Mesh Tree -->
+            <aside class="wb-tree" aria-label="Model Ağacı">
+              <div class="wb-pane-title" data-i18n="lab.treeTitle">MODEL AĞACI</div>
+
+              <div class="tree-section">
+                <div class="tree-group-label" data-i18n="lab.partsLabel">Bileşenler</div>
+                <label class="tree-toggle">
+                  <input type="checkbox" id="chkCore" checked />
+                  <span class="tree-check"></span>
+                  <span id="lblCore">Ana Gövde / Hub</span>
+                </label>
+                <label class="tree-toggle">
+                  <input type="checkbox" id="chkDetail" checked />
+                  <span class="tree-check"></span>
+                  <span id="lblDetail">24 Türbin Kanadı</span>
+                </label>
+                <label class="tree-toggle">
+                  <input type="checkbox" id="chkOuter" checked />
+                  <span class="tree-check"></span>
+                  <span id="lblOuter">Dış Muhafaza (Shroud)</span>
+                </label>
+                <label class="tree-toggle">
+                  <input type="checkbox" id="chkVectors" checked />
+                  <span class="tree-check"></span>
+                  <span data-i18n="lab.bcVectors">Yük &amp; Sınır Vektörleri</span>
+                </label>
+              </div>
+
+              <div class="tree-section">
+                <div class="tree-group-label" data-i18n="lab.matLabel">Malzeme Kütüphanesi</div>
+                <select id="materialSelect" class="wb-select" aria-label="Malzeme Seçimi">
+                  <option value="inconel" data-i18n="mat.inconel">Inconel 718 (Süperalaşım)</option>
+                  <option value="titanium" data-i18n="mat.titanium">Ti-6Al-4V (Grade 5)</option>
+                  <option value="al7075" data-i18n="mat.al7075">Al 7075-T6 (Havacılık)</option>
+                  <option value="steel4340" data-i18n="mat.steel4340">AISI 4340 (Alaşımlı Çelik)</option>
+                </select>
+                <div class="mat-props" id="matPropsBox">
+                  <div><span data-i18n="lab.propYield">Akma (σy)</span><strong id="mpYield">1035 MPa</strong></div>
+                  <div><span data-i18n="lab.propModulus">Elastisite (E)</span><strong id="mpModulus">205 GPa</strong></div>
+                  <div><span data-i18n="lab.propDensity">Yoğunluk (ρ)</span><strong id="mpDensity">8.19 g/cm³</strong></div>
+                  <div><span data-i18n="lab.propMass">Kütle</span><strong id="mpMass">14.8 kg</strong></div>
+                </div>
+              </div>
+
+              <div class="tree-section">
+                <div class="tree-group-label" data-i18n="lab.sectionCut">Canlı Kesit (X-Düzlemi)</div>
+                <input type="range" id="clipSlider" min="-2.2" max="2.4" step="0.05" value="2.4" class="wb-range" aria-label="Kesit Düzlemi" />
+                <div class="clip-meta">
+                  <span id="clipStatus">Tam Gövde</span>
+                  <button type="button" class="link-reset" id="btnResetClip" data-i18n="lab.reset">Sıfırla</button>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Column 2: Main 3D WebGL Viewport -->
+            <div class="wb-viewport-col">
+              <div class="lab-canvas-wrap" id="webglContainer">
+                <div class="wb-loading-overlay" id="wbLoadingOverlay" aria-live="polite">
+                  <span data-i18n="lab.loading">3D CAE Motoru Hazırlanıyor...</span>
+                </div>
+                <!-- Top-Left Technical Overlay -->
+                <div class="vp-hud-tl">
+                  <div class="hud-mode" id="vpModeLabel">3D Parametrik CAD Katı Model</div>
+                  <div class="hud-sub" id="vpStatsLabel">Inconel 718 · 24 Aerodinamik Kanat · PBR Metalik</div>
+                </div>
+
+                <!-- Live Surface Probe Tooltip (Raycaster Hover Readout) -->
+                <div class="probe-pill" id="probePill" hidden>
+                  <span class="probe-label" id="probeTitle">NOKTA ÖLÇÜMÜ</span>
+                  <strong id="probeVal">382.4 MPa</strong>
+                  <span class="probe-coords" id="probeCoords">X: 0.42  Y: 1.12  Z: -0.18</span>
+                </div>
+
+                <!-- Vertical ANSYS-Style Multi-Tick Color Legend -->
+                <div class="pro-legend" id="proLegend">
+                  <span class="legend-unit" id="legendUnit">MPa</span>
+                  <div class="legend-body">
+                    <div class="legend-gradient" id="legendGradient"></div>
+                    <div class="legend-ticks" id="legendTicks">
+                      <span>640</span>
+                      <span>480</span>
+                      <span>320</span>
+                      <span>160</span>
+                      <span>0</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom Viewport Toolbar -->
+                <div class="vp-toolbar">
+                  <button class="vp-tool-btn" id="btnWireframe" type="button" data-i18n="lab.btnWire">Mesh Ağı</button>
+                  <button class="vp-tool-btn" id="btnExplode" type="button" data-i18n="lab.btnExplode">Montaj Ayır</button>
+                  <button class="vp-tool-btn active" id="btnAutoSpin" type="button" data-i18n="lab.btnSpin">Dönüş</button>
+                  <button class="vp-tool-btn" id="btnDeformAmp" type="button">Deformasyon 1×</button>
+                  <button class="vp-tool-btn" id="btnResetCam" type="button" data-i18n="lab.reset">Sıfırla</button>
+                </div>
+
+                <!-- Synchronized 3D Axis Triad -->
+                <canvas id="axisTriad" class="axis-triad" width="84" height="84" aria-hidden="true"></canvas>
+              </div>
+            </div>
+
+            <!-- Column 3: Live Multi-Physics Solver Controls & Telemetry -->
+            <aside class="wb-inspector" aria-label="Çözücü Parametreleri ve Sonuçlar">
+              <div class="wb-pane-title" data-i18n="lab.solverTitle">ÇÖZÜCÜ &amp; SONUÇLAR</div>
+
+              <!-- Dual Interactive Sliders (Load/RPM & Thermal) -->
+              <div class="solver-controls">
+                <div class="sc-slider">
+                  <div class="slider-meta">
+                    <span id="loadSliderLabel">Çalışma Devri (RPM)</span>
+                    <strong id="loadReadout">16.500 RPM</strong>
+                  </div>
+                  <input type="range" id="rpmSlider" min="6000" max="28000" step="500" value="16500" class="wb-range" aria-label="Yük veya Devir" />
+                </div>
+
+                <div class="sc-slider">
+                  <div class="slider-meta">
+                    <span data-i18n="lab.tempLabel">Çalışma Sıcaklığı</span>
+                    <strong id="tempReadout">540 °C</strong>
+                  </div>
+                  <input type="range" id="tempSlider" min="25" max="850" step="5" value="540" class="wb-range" aria-label="Çalışma Sıcaklığı" />
+                </div>
+              </div>
+
+              <!-- 6 Mode-Aware Calculated Engineering KPIs -->
+              <div class="wb-kpi-grid">
+                <div class="kpi-box">
+                  <span data-i18n="lab.k1">MAKS. VON MISES</span>
+                  <strong id="kpiStress">412 MPa</strong>
+                </div>
+                <div class="kpi-box">
+                  <span data-i18n="lab.k2">GÜVENLİK (SF)</span>
+                  <strong id="kpiSafety" class="sf-ok">2.38×</strong>
+                </div>
+                <div class="kpi-box">
+                  <span data-i18n="lab.k3">DEFORMASYON</span>
+                  <strong id="kpiDeform">0.12 mm</strong>
+                </div>
+                <div class="kpi-box">
+                  <span data-i18n="lab.k4">TEPE SICAKLIK</span>
+                  <strong id="kpiTemp">540 °C</strong>
+                </div>
+                <div class="kpi-box">
+                  <span id="kpi5Label">ETKİN AKMA (σy)</span>
+                  <strong id="kpi5Val">942 MPa</strong>
+                </div>
+                <div class="kpi-box">
+                  <span id="kpi6Label">1. DOĞAL FREKANS</span>
+                  <strong id="kpi6Val">418 Hz</strong>
+                </div>
+              </div>
+
+              <!-- Live Stress vs. Load Curve + Convergence Indicator -->
+              <div class="wb-chart-box">
+                <div class="chart-head">
+                  <span data-i18n="lab.chartTitle">Gerilme / Yük Eğrisi</span>
+                  <span class="chart-badge" id="solverStateBadge">YAKINSADI</span>
+                </div>
+                <svg id="stressChart" viewBox="0 0 260 64" width="100%" height="64" aria-hidden="true">
+                  <line x1="8" y1="56" x2="252" y2="56" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <line x1="8" y1="32" x2="252" y2="32" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" stroke-width="1"/>
+                  <line id="yieldLine" x1="8" y1="14" x2="252" y2="14" stroke="rgba(239,68,68,0.55)" stroke-dasharray="4 3" stroke-width="1"/>
+                  <path id="stressCurvePath" d="" fill="none" stroke="#0EA5E9" stroke-width="2"/>
+                  <circle id="stressOperatingDot" cx="130" cy="34" r="4" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2"/>
+                </svg>
+              </div>
+
+              <a href="#iletisim" class="btn-primary btn-full wb-cta">
+                <span data-i18n="lab.cta">Analiz Talebi Oluştur</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="9 6 15 12 9 18"/>
+                </svg>
+              </a>
+            </aside>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. ÖRNEK TEKNİK ÇIKTILAR, 4 ADIMDA SÜREÇ & STANDARTLAR
+         ==================================================================== -->
+    <section class="section-process" id="surec">
+      <div class="container-large">
+
+        <!-- Representative Deliverables / Anonymized Sample Case Studies -->
+        <div class="section-header-row">
+          <div>
+            <span class="rk-eyebrow" data-i18n="cases.eyebrow">ÖRNEK MÜHENDİSLİK ÇIKTILARI · NDA ANONİM</span>
+            <h2 class="rk-section-title" data-i18n="cases.title">Teslimat Kapsamı ve Vaka Örnekleri</h2>
+          </div>
+          <p class="stack-note" data-i18n="cases.sub">
+            Gizlilik sözleşmesi gereği müşteri bilgileri gizlenir; her projede revize 3D CAD, teknik resim ve doğrulama raporu birlikte teslim edilir.
+          </p>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card" data-project-open="4" tabindex="0" role="button">
+            <div class="case-head">
+              <span class="case-badge" data-i18n="case.0.tag">01 · FEA &amp; TERMAL DOĞRULAMA</span>
+              <span class="case-metric" data-i18n="case.0.metric">%18 Kütle Azaltımı</span>
+            </div>
+            <h3 data-i18n="case.0.title">Türbomakine Rotor Diski — Mukavemet &amp; Yorulma Optimizasyonu</h3>
+            <p data-i18n="case.0.desc">Inconel 718 rotor geometrisinde 22.000 RPM santrifüj + termal yük altında topoloji optimizasyonu ve güvenlik katsayısı (SF ≥ 2.1) doğrulaması.</p>
+            <div class="case-deliverables">
+              <span data-i18n="case.0.del">Çıktı: Revize STEP · ANSYS Raporu · ISO/GD&amp;T Resim</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 6 15 12 9 18"/></svg>
+            </div>
+          </article>
+
+          <article class="case-card" data-project-open="5" tabindex="0" role="button">
+            <div class="case-head">
+              <span class="case-badge" data-i18n="case.1.tag">02 · CFD &amp; ISIL YÖNETİM</span>
+              <span class="case-metric" data-i18n="case.1.metric">−%24 Basınç Kaybı</span>
+            </div>
+            <h3 data-i18n="case.1.title">Isı Değiştirici Manifoldu — Akış Dağılımı &amp; CHT Optimizasyonu</h3>
+            <p data-i18n="case.1.desc">ANSYS Fluent k-ω SST ve eşlenik ısı transferi (CHT) modeli ile ölü akış bölgelerinin giderilmesi ve kanal içi akış homojenizasyonu.</p>
+            <div class="case-deliverables">
+              <span data-i18n="case.1.del">Çıktı: CFD Raporu · Akış Görselleri · Optimize CAD</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 6 15 12 9 18"/></svg>
+            </div>
+          </article>
+
+          <article class="case-card" data-project-open="6" tabindex="0" role="button">
+            <div class="case-head">
+              <span class="case-badge" data-i18n="case.2.tag">03 · CAD API &amp; OTOMASYON</span>
+              <span class="case-metric" data-i18n="case.2.metric">%80 Süre Kazanımı</span>
+            </div>
+            <h3 data-i18n="case.2.title">Parametrik Montaj Konfigüratörü &amp; Otomatik BOM Eklentisi</h3>
+            <p data-i18n="case.2.desc">SOLIDWORKS / Siemens NX ortamında varyant parça üretimi, otomatik teknik resim çıktısı ve ERP uyumlu malzeme listesi (BOM) aktarımı.</p>
+            <div class="case-deliverables">
+              <span data-i18n="case.2.del">Çıktı: C# / Python Eklentisi · Kaynak Kod · Dokümantasyon</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 6 15 12 9 18"/></svg>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4-Step Engineering Workflow -->
+        <div class="workflow-band">
+          <div class="wf-head">
+            <span class="rk-eyebrow" data-i18n="wf.eyebrow">NASIL ÇALIŞIYORUZ?</span>
+            <h3 data-i18n="wf.title">Tekliften Teknik Teslimata 4 Adımlı Süreç</h3>
+          </div>
+          <div class="workflow-grid">
+            <div class="wf-step">
+              <span class="wf-num">01</span>
+              <h4 data-i18n="wf.0.t">NDA &amp; Veri Alımı</h4>
+              <p data-i18n="wf.0.d">Karşılıklı gizlilik sözleşmesi, teknik isterler ve STEP / Native CAD dosyalarının alınması.</p>
+            </div>
+            <div class="wf-step">
+              <span class="wf-num">02</span>
+              <h4 data-i18n="wf.1.t">Modelleme &amp; Mesh</h4>
+              <p data-i18n="wf.1.d">Parametrik 3D tasarım, geometri iyileştirme, sınır koşulları ve mesh bağımsızlık kurulumu.</p>
+            </div>
+            <div class="wf-step">
+              <span class="wf-num">03</span>
+              <h4 data-i18n="wf.2.t">Çözüm &amp; Doğrulama</h4>
+              <p data-i18n="wf.2.d">ANSYS FEA/CFD çözümü, yakınsama kontrolleri ve tasarım revizyon döngüleri.</p>
+            </div>
+            <div class="wf-step">
+              <span class="wf-num">04</span>
+              <h4 data-i18n="wf.3.t">Rapor &amp; CAD Teslimi</h4>
+              <p data-i18n="wf.3.d">Revize 3D CAD paketleri, ISO/GD&amp;T teknik resimler ve detaylı mühendislik raporu teslimi.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Platform & Format Strip (No Bloated Repetition) -->
+        <div class="stack-bar" id="altyapi" aria-label="Kullanılan Mühendislik Platformları">
+          <span class="stack-bar-label" data-i18n="stack.barLabel">PLATFORMLAR</span>
+          <div class="stack-bar-chips">
+            <span>ANSYS Mechanical · Fluent · CFX</span>
+            <span>CATIA V5 / 3DEXPERIENCE</span>
+            <span>Siemens NX</span>
+            <span>SOLIDWORKS</span>
+            <span>AutoCAD</span>
+            <span>Python · C# · CAD API</span>
+          </div>
+        </div>
+
+        <!-- Full-Bleed Dark Photo + Interactive Accordion Band -->
+        <div class="approach-banner">
+          <img class="approach-bg" src="assets/real-turbine-blades.webp" alt="Echyb Mühendislik Standartları" loading="lazy" decoding="async" />
+          <div class="approach-gradient" aria-hidden="true"></div>
+
+          <div class="approach-inner">
+            <div class="approach-top">
+              <span class="rk-eyebrow" data-i18n="approach.eyebrow">ÇALIŞMA STANDARTLARIMIZ</span>
+              <h2 class="approach-title" data-i18n="approach.title">Tasarım, Analiz ve Doğrulama Odaklı Çalışma</h2>
+              <a href="#iletisim" class="btn-primary">
+                <span data-i18n="approach.cta">İletişime Geçin</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="9 6 15 12 9 18"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="rk-accordion" id="approachAccordion">
+              <div class="acc-item open">
+                <button type="button" class="acc-head" aria-expanded="true">
+                  <span data-i18n="acc.0.t">Yalnızca Mühendislik ve Yazılım Hizmeti</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="acc-body">
+                  <p data-i18n="acc.0.d">Firmamızda fiziksel imalat bulunmaz. Tüm kaynağımızı 3D CAD modelleme, ANSYS FEA/CFD analizleri, teknik resim hazırlama ve mühendislik yazılımlarına ayırıyoruz.</p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-head" aria-expanded="false">
+                  <span data-i18n="acc.1.t">Standartlara Uygun Dokümantasyon ve Raporlama</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="acc-body">
+                  <p data-i18n="acc.1.d">Her FEA/CFD analizinde mesh kalitesi, sınır koşulları ve yakınsama kontrolleri raporlanır; 2D/3D teknik dokümantasyon ISO 2768 ve ASME GD&amp;T kurallarına uygun teslim edilir.</p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-head" aria-expanded="false">
+                  <span data-i18n="acc.2.t">CAD Otomasyonu ve Gizlilik (NDA)</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="acc-body">
+                  <p data-i18n="acc.2.d">Özel CAD API eklentileriyle tekrarlayan tasarım iş yükünü azaltıyor, tüm müşteri verilerini karşılıklı gizlilik sözleşmesi (NDA) kapsamında koruyoruz.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5B. SIKÇA SORULAN SORULAR (B2B Mühendislik & Satın Alma SSS)
+         ==================================================================== -->
+    <section class="section-faq" id="sss">
+      <div class="container-large faq-layout">
+        <div class="faq-intro">
+          <span class="rk-eyebrow" data-i18n="faq.eyebrow">SIKÇA SORULAN SORULAR</span>
+          <h2 class="rk-section-title" data-i18n="faq.title">Teknik Süreç, Gizlilik ve Teslimat</h2>
+          <p class="faq-desc" data-i18n="faq.desc">
+            Ar-Ge ve satın alma ekiplerinin proje başlangıcında en sık sorduğu sorulara doğrudan teknik yanıtlar.
+          </p>
+          <a href="assets/ECHYB-Yetkinlik-Dosyasi.pdf" download class="btn-secondary">
+            <span data-i18n="faq.pdfCta">Yetkinlik Dosyasını İndir (PDF)</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="9 6 15 12 9 18"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="rk-accordion faq-accordion" id="faqAccordion">
+          <div class="acc-item open">
+            <button type="button" class="acc-head" aria-expanded="true">
+              <span data-i18n="faq.0.q">Gizlilik (NDA) ve fikri mülkiyet (IP) nasıl korunuyor?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="acc-body">
+              <p data-i18n="faq.0.a">Talep edilmesi halinde ilk teknik dosya paylaşımından önce karşılıklı Gizlilik Sözleşmesi (Mutual NDA) imzalanır. CAD modelleriniz ve analiz verileriniz hiçbir üçüncü tarafla paylaşılmaz; proje tamamlandığında talebiniz üzerine kalıcı olarak silinir.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-head" aria-expanded="false">
+              <span data-i18n="faq.1.q">Tipik 3D CAD, FEA veya CFD projelerinin teslim süresi nedir?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="acc-body">
+              <p data-i18n="faq.1.a">Standart parça modelleme veya tekil yapısal/akış analizleri temiz CAD alımından itibaren ortalama 3–10 iş gününde tamamlanır. Çoklu tasarım optimizasyonu veya özel CAD API projeleri aşamalı teslim takvimiyle yürütülür.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-head" aria-expanded="false">
+              <span data-i18n="faq.2.q">Bir analiz veya tasarım projesine başlamak için hangi veriler gerekir?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="acc-body">
+              <p data-i18n="faq.2.a">Mevcut 3D CAD geometrisi (STEP, IGES, Parasolid veya native CAD), malzeme özellikleri, çalışma yükleri/sıcaklık/akış sınır koşulları ve hedef performans kriterleri yeterlidir. Geometriniz yoksa teknik eskizden 3D modelleme ile başlayabiliriz.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-head" aria-expanded="false">
+              <span data-i18n="faq.3.q">Mevcut CAD/PLM yazılım ortamımıza uyum sağlıyor musunuz?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="acc-body">
+              <p data-i18n="faq.3.a">Evet. CATIA, Siemens NX, SOLIDWORKS, AutoCAD ve ANSYS ekosistemlerinde hem native hem nötr (STEP, Parasolid, IGES, DWG) formatlarla çalışıyor; kurum içi klasörleme ve teknik resim şablonlarınıza birebir uyumlu teslimat yapıyoruz.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-head" aria-expanded="false">
+              <span data-i18n="faq.4.q">Fiziksel imalat veya prototip üretimi de yapıyor musunuz?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="acc-body">
+              <p data-i18n="faq.4.a">Hayır. Fiziksel imalat yapmıyoruz; tüm odağımız 3D CAD tasarım, FEA/CFD sayısal doğrulama, üretime hazır ISO/GD&amp;T teknik dokümantasyon ve özel mühendislik yazılımlarıdır.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. İLETİŞİM & GERÇEK TEKNİK TEKLİF FORMU
+         ==================================================================== -->
+    <section class="section-contact" id="iletisim">
+      <div class="container-large contact-layout">
+        <div class="contact-info">
+          <span class="rk-eyebrow" data-i18n="contact.eyebrow">İLETİŞİM</span>
+          <h2 class="contact-title" data-i18n="contact.title">Projeniz İçin Teklif Alın</h2>
+          <p class="contact-desc" data-i18n="contact.desc">
+            3D CAD modelleme, ANSYS FEA/CFD analizi veya özel yazılım ihtiyaçlarınız için proje özetinizi iletin. 24 saat içinde teknik değerlendirme ile dönüş yapıyoruz.
+          </p>
+
+          <div class="contact-list">
+            <div class="cl-row">
+              <span data-i18n="contact.emailLabel">KURUMSAL E-POSTA</span>
+              <a href="mailto:echyb@echyb.com">echyb@echyb.com</a>
+            </div>
+            <div class="cl-row">
+              <span data-i18n="contact.slaLabel">TEKNİK DEĞERLENDİRME SÜRESİ</span>
+              <strong data-i18n="contact.slaVal">24 Saat İçinde Mühendislik Dönüşü</strong>
+            </div>
+            <div class="cl-row">
+              <span data-i18n="contact.scopeLabel">HİZMET MODELİ</span>
+              <strong data-i18n="contact.scopeVal">Türkiye &amp; Uluslararası Uzaktan Mühendislik Hizmeti</strong>
+            </div>
+            <div class="cl-row">
+              <span data-i18n="contact.fmt">DESTEKLENEN FORMATLAR</span>
+              <strong>STEP · IGES · Parasolid · CATPart · PRT · SLDPRT · DWG</strong>
+            </div>
+            <div class="cl-row">
+              <span data-i18n="contact.nda">GİZLİLİK</span>
+              <strong data-i18n="contact.ndaVal">Tüm projelerde karşılıklı NDA sözleşmesi uygulanır.</strong>
+            </div>
+            <div class="cl-row">
+              <span data-i18n="contact.capLabel">KURUMSAL BROŞÜR</span>
+              <a href="capability-statement.html" data-i18n="contact.capLink">Mühendislik Yetkinlik Dosyası (Görüntüle / PDF)</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-card" id="quoteForm" action="https://formsubmit.co/echyb@echyb.com" method="POST" enctype="multipart/form-data" novalidate>
+          <!-- FormSubmit Control Fields -->
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <div class="cc-head">
+            <h3 data-i18n="form.title">Teknik Teklif Formu</h3>
+            <span class="cc-tag">NDA</span>
+          </div>
+
+          <div class="service-pills" role="group" aria-label="Hizmet Seçimi">
+            <button type="button" class="s-pill active" data-val="3D CAD Modelleme" data-i18n="form.p0">3D CAD</button>
+            <button type="button" class="s-pill" data-val="FEA Analiz" data-i18n="form.p1">FEA Analiz</button>
+            <button type="button" class="s-pill" data-val="CFD Analiz" data-i18n="form.p2">CFD Analiz</button>
+            <button type="button" class="s-pill" data-val="Mühendislik Yazılımı" data-i18n="form.p3">Yazılım / API</button>
+          </div>
+          <input type="hidden" id="qService" name="service" value="3D CAD Modelleme" />
+
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="qName" data-i18n="form.name">Ad Soyad / Firma</label>
+              <input type="text" id="qName" name="name" required placeholder="Adınız ve firma adı" />
+            </div>
+            <div class="form-field">
+              <label for="qEmail" data-i18n="form.email">Kurumsal E-posta</label>
+              <input type="email" id="qEmail" name="email" required placeholder="ad@firma.com" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="qPlatform" data-i18n="form.software">Tercih Edilen Platform</label>
+              <select id="qPlatform" name="platform">
+                <option value="Echyb Önerisi" data-i18n="form.opt0">Echyb Önerisi</option>
+                <option value="ANSYS">ANSYS (Mechanical / Fluent / CFX)</option>
+                <option value="CATIA">CATIA (V5 / 3DEXPERIENCE)</option>
+                <option value="Siemens NX">Siemens NX</option>
+                <option value="SOLIDWORKS">SOLIDWORKS</option>
+                <option value="AutoCAD">AutoCAD</option>
+                <option value="Yazılım / CAD API" data-i18n="form.opt6">Özel Yazılım / CAD API</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="qFile" data-i18n="form.file">Teknik Dosya Eki (Opsiyonel · Maks. 5 MB)</label>
+              <input type="file" id="qFile" name="attachment" class="file-input" accept=".step,.stp,.iges,.igs,.x_t,.dwg,.dxf,.pdf,.zip" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="qMsg" data-i18n="form.message">Proje Özeti</label>
+            <textarea id="qMsg" name="message" rows="4" required placeholder="Tasarım, analiz türü, hedef teslim süresi veya büyük CAD dosya linkinizi yazın..."></textarea>
+          </div>
+
+          <label class="consent-check">
+            <input type="checkbox" id="qConsent" name="kvkk_nda_consent" required />
+            <span>
+              <button type="button" class="inline-legal-btn" data-legal-open="kvkk" data-i18n="form.kvkkLink">KVKK Aydınlatma Metni</button>
+              <span data-i18n="form.consentMid"> ve </span>
+              <button type="button" class="inline-legal-btn" data-legal-open="nda" data-i18n="form.ndaLink">Gizlilik &amp; NDA Politikası</button>
+              <span data-i18n="form.consentEnd"> kapsamında proje verilerimin teklif değerlendirmesi amacıyla işlenmesini onaylıyorum.</span>
+            </span>
+          </label>
+
+          <button type="submit" class="btn-primary btn-full" id="quoteSubmitBtn">
+            <span data-i18n="form.submit" id="quoteSubmitText">Teklif Talebi Gönder</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="9 6 15 12 9 18"/>
+            </svg>
+          </button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       MULTI-COLUMN DIRECTORY FOOTER (#0D0D0D)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container-large">
+      <div class="footer-top">
+        <a href="#top" class="footer-brand" aria-label="Echyb Ana Sayfa">
+          <img src="assets/echyb-logo.png" alt="ECHYB" class="footer-logo" />
+          <span class="footer-sub" data-i18n="footer.sub">MÜHENDİSLİK &amp; YAZILIM</span>
+        </a>
+
+        <div class="footer-badges">
+          <span>3D CAD · FEA · CFD</span>
+          <span>100% NDA</span>
+        </div>
+      </div>
+
+      <div class="footer-directory">
+        <div class="fd-col">
+          <h3 data-i18n="nav.solutions">Çözümlerimiz</h3>
+          <a href="#cozumler" data-project-open="0" data-i18n="footer.s0">3D Tasarım &amp; CAD</a>
+          <a href="#cozumler" data-project-open="1" data-i18n="footer.s1">FEA Yapısal Analiz</a>
+          <a href="#cozumler" data-project-open="2" data-i18n="footer.s2">CFD Akışkanlar Analizi</a>
+          <a href="#cozumler" data-project-open="3" data-i18n="footer.s3">Mühendislik Yazılımları</a>
+        </div>
+        <div class="fd-col">
+          <h3 data-i18n="footer.platforms">Platformlar</h3>
+          <a href="#altyapi">ANSYS Mechanical / Fluent</a>
+          <a href="#altyapi">CATIA V5 / 3DEXPERIENCE</a>
+          <a href="#altyapi">Siemens NX</a>
+          <a href="#altyapi">SOLIDWORKS &amp; AutoCAD</a>
+        </div>
+        <div class="fd-col">
+          <h3 data-i18n="nav.lab">3D Simülasyon</h3>
+          <a href="#laboratuvar" data-i18n="footer.l0">CAD Katı Görüntüleyici</a>
+          <a href="#laboratuvar" data-i18n="footer.l1">FEA &amp; Termal Analiz</a>
+          <a href="#laboratuvar" data-i18n="footer.l2">CFD Akış Simülasyonu</a>
+        </div>
+        <div class="fd-col">
+          <h3 data-i18n="nav.about">Kurumsal</h3>
+          <a href="#hakkimizda" data-i18n="footer.about">Hakkımızda</a>
+          <a href="#surec" data-i18n="footer.cases">Vaka Örnekleri &amp; Süreç</a>
+          <a href="#sss" data-i18n="footer.faq">Sıkça Sorulan Sorular</a>
+          <a href="capability-statement.html" data-i18n="footer.capStmt">Yetkinlik Dosyası (PDF)</a>
+        </div>
+        <div class="fd-col">
+          <h3 data-i18n="nav.contact">İletişim</h3>
+          <a href="mailto:echyb@echyb.com">echyb@echyb.com</a>
+          <a href="#iletisim" data-i18n="footer.quote">Teklif Talebi</a>
+        </div>
+      </div>
+
+      <div class="footer-utility">
+        <div class="footer-direct">
+          <a href="mailto:echyb@echyb.com" class="footer-direct-link">echyb@echyb.com</a>
+          <span class="footer-dot" aria-hidden="true">·</span>
+          <a href="#iletisim" class="footer-direct-link" data-i18n="footer.quote">Teklif Talebi</a>
+        </div>
+        <button type="button" class="back-to-top" id="backToTop" aria-label="Yukarı Çık">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="footer-legal">
+        <span data-i18n="footer.copy">© 2026 ECHYB Mühendislik &amp; Yazılım. Tüm hakları saklıdır.</span>
+        <div class="legal-links">
+          <button type="button" class="legal-link-btn" data-legal-open="nda" data-i18n="footer.ndaPolicy">Gizlilik &amp; NDA Politikası</button>
+          <button type="button" class="legal-link-btn" data-legal-open="kvkk" data-i18n="footer.kvkk">KVKK Aydınlatma Metni</button>
+          <button type="button" class="legal-link-btn" data-legal-open="cookies" data-i18n="footer.cookies">Çerez Politikası</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Technical Detail Modal -->
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Kapat">×</button>
+      <div class="modal-img-wrap"><img id="modalImg" src="assets/real-turbine-stages.webp" alt="ECHYB Teknik Detay" loading="lazy" decoding="async" /></div>
+      <div class="modal-body">
+        <span class="rk-eyebrow" id="modalTag"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <div class="modal-specs" id="modalSpecs"></div>
+        <a href="#iletisim" class="btn-primary" id="modalCta">
+          <span data-i18n="modal.cta">Bu Alanda Teklif Al</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polyline points="9 6 15 12 9 18"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal (KVKK & Confidentiality/NDA Policy) -->
+  <div class="modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" hidden>
+    <div class="modal-backdrop" id="legalBackdrop"></div>
+    <div class="modal-box legal-modal-box">
+      <button class="modal-close" id="legalClose" type="button" aria-label="Kapat">×</button>
+      <div class="modal-body legal-modal-body">
+        <span class="rk-eyebrow" id="legalModalEyebrow">ECHYB · KURUMSAL</span>
+        <h3 id="legalModalTitle">Gizlilik &amp; NDA Politikası</h3>
+        <div class="legal-modal-content" id="legalModalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=20261220" defer></script>
+</body>
+</html>

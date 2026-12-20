@@ -1,0 +1,23 @@
+{
+  "name": "ECHYB — 3D CAD Tasarım, FEA/CFD Analiz ve Mühendislik Yazılımları",
+  "short_name": "ECHYB",
+  "description": "3D CAD modelleme, ANSYS tabanlı FEA/CFD mühendislik analizleri ve özel CAD API yazılımları.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

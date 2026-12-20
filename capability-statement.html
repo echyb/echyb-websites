@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <title>ECHYB — Mühendislik Yetkinlik Dosyası (Capability Statement)</title>
+  <meta name="description" content="ECHYB kurumsal mühendislik yetkinlik dosyası: 3D CAD modelleme, ANSYS FEA/CFD analizleri, CAD API otomasyonu, standartlar ve teslimat kapsamı." />
+  <link rel="canonical" href="https://echyb.com/capability-statement.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/echyb-favicon.png" />
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --surface: #141414;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #ffffff;
+      --muted: rgba(255, 255, 255, 0.68);
+      --accent: #0ea5e9;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 20px 64px;
+    }
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tb-left, .tb-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .tb-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .tb-btn:hover { background: #ffffff; color: #000000; }
+    .tb-btn.primary { background: #ffffff; color: #000000; border-color: #ffffff; }
+    .tb-btn.primary:hover { background: #0284c7; color: #ffffff; border-color: #0284c7; }
+    .tb-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .sheet {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 44px 48px;
+    }
+    .sheet-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .sheet-logo { height: 34px; width: auto; display: block; margin-bottom: 10px; }
+    .doc-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+    .sheet-meta { text-align: right; font-size: 13px; color: var(--muted); }
+    .sheet-meta strong { display: block; color: var(--text); font-size: 14px; }
+
+    .summary {
+      font-size: 16px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 26px;
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .kpi {
+      background: #0d0d0d;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+    }
+    .kpi strong { display: block; font-size: 18px; font-weight: 700; color: var(--text); }
+    .kpi span { font-size: 12px; color: var(--muted); }
+
+    .sec-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 24px 0 12px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .card {
+      background: #0d0d0d;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px 18px;
+    }
+    .card h2 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+    .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 8px; }
+    .card ul { padding-left: 17px; font-size: 13px; color: rgba(255, 255, 255, 0.82); display: flex; flex-direction: column; gap: 3px; }
+
+    .table-wrap {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: #0d0d0d; font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    tr:last-child td { border-bottom: none; }
+
+    .sheet-footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .sheet-footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 720px) {
+      .sheet { padding: 24px 20px; }
+      .kpi-strip, .grid-2 { grid-template-columns: 1fr; }
+      .sheet-meta { text-align: left; }
+    }
+
+    /* Print-Ready Executive White Single-Page A4 PDF Styling */
+    @page { size: A4; margin: 10mm 12mm; }
+    @media print {
+      body { font-family: 'Segoe UI', -apple-system, Arial, sans-serif !important; background: #ffffff !important; color: #111827 !important; padding: 0 !important; font-size: 9.8px !important; line-height: 1.36 !important; }
+      .toolbar { display: none !important; }
+      .sheet {
+        max-width: 100% !important;
+        background: #ffffff !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+      .sheet-logo { filter: invert(1) !important; height: 22px !important; margin-bottom: 5px !important; }
+      .sheet-head { flex-wrap: nowrap !important; align-items: center !important; border-bottom-color: #0284c7 !important; padding-bottom: 10px !important; margin-bottom: 11px !important; }
+      .doc-tag { font-size: 9.2px !important; }
+      .doc-tag, .sec-title, .sheet-footer a { color: #0284c7 !important; }
+      .sheet-meta { text-align: right !important; font-size: 9.5px !important; }
+      .sheet-meta strong { font-size: 11px !important; }
+      .summary { color: #111827 !important; font-size: 10.6px !important; margin-bottom: 11px !important; }
+      .kpi-strip { grid-template-columns: repeat(4, 1fr) !important; gap: 7px !important; margin-bottom: 11px !important; }
+      .kpi { padding: 7px 10px !important; }
+      .kpi strong { font-size: 13px !important; }
+      .kpi, .card { background: #f8fafc !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .card { padding: 8px 11px !important; }
+      .card h2 { font-size: 11.5px !important; margin-bottom: 3px !important; }
+      .card p { font-size: 9.5px !important; margin-bottom: 5px !important; }
+      .card ul { font-size: 9.5px !important; gap: 2px !important; }
+      .kpi strong, .sheet-meta strong, .card h2 { color: #0f172a !important; }
+      .kpi span, .sheet-meta, .card p, .sheet-footer, th { color: #475569 !important; }
+      .card ul, td { color: #1e293b !important; }
+      .table-wrap { border-color: #cbd5e1 !important; }
+      th { background: #f1f5f9 !important; font-size: 9px !important; }
+      th, td { border-bottom-color: #e2e8f0 !important; padding: 5.5px 9px !important; font-size: 9.5px !important; }
+      .sec-title { margin: 11px 0 6px !important; font-size: 10px !important; }
+      .grid-2 { grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+      .sheet-footer { margin-top: 12px !important; padding-top: 8px !important; border-top-color: #cbd5e1 !important; font-size: 9.5px !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="tb-left">
+      <a href="/" class="tb-btn">← echyb.com</a>
+    </div>
+    <div class="tb-right">
+      <a href="assets/ECHYB-Yetkinlik-Dosyasi.pdf" download class="tb-btn">PDF İndir</a>
+      <button type="button" class="tb-btn primary" id="btnPrint">Yazdır / A4 PDF</button>
+    </div>
+  </div>
+
+  <article class="sheet">
+    <header class="sheet-head">
+      <div>
+        <img src="assets/echyb-logo.png" alt="ECHYB" class="sheet-logo" />
+        <div class="doc-tag">KURUMSAL YETKİNLİK DOSYASI · ENGINEERING CAPABILITY STATEMENT</div>
+      </div>
+      <div class="sheet-meta">
+        <strong>ECHYB Mühendislik &amp; Yazılım</strong>
+        <span>echyb@echyb.com · https://echyb.com</span><br />
+        <span>Türkiye &amp; Uluslararası Uzaktan Mühendislik</span>
+      </div>
+    </header>
+
+    <p class="summary">
+      ECHYB; 3D CAD parametrik modelleme, ANSYS tabanlı FEA/CFD sayısal mühendislik analizleri ve özel CAD API otomasyon yazılımları sunan bağımsız bir mühendislik firmasıdır. Fiziksel imalat yerine tüm teknik kapasitemizi tasarım, doğrulama ve üretime hazır dokümantasyon çıktısına odaklıyoruz.
+    </p>
+
+    <div class="kpi-strip">
+      <div class="kpi"><strong>±0.01 mm</strong><span>ISO 2768 / ASME GD&amp;T</span></div>
+      <div class="kpi"><strong>FEA · CFD</strong><span>ANSYS Mechanical / Fluent</span></div>
+      <div class="kpi"><strong>100% NDA</strong><span>Karşılıklı Gizlilik Politikası</span></div>
+      <div class="kpi"><strong>24 Saat</strong><span>Teknik Değerlendirme SLA</span></div>
+    </div>
+
+    <div class="sec-title">1. TEMEL YETKİNLİK MATRİSİ · CORE COMPETENCIES</div>
+    <div class="grid-2">
+      <section class="card">
+        <h2>3D Tasarım &amp; CAD Modelleme</h2>
+        <p>CATIA V5/3DEXPERIENCE, Siemens NX, SOLIDWORKS, AutoCAD</p>
+        <ul>
+          <li>Parametrik 3D parça, karmaşık montaj ve Class-A yüzey modelleme</li>
+          <li>Tersine mühendislik ve platformlar arası CAD dönüşümü</li>
+          <li>ISO 2768 / ASME Y14.5 GD&amp;T teknik resim paketleri</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>FEA Yapısal &amp; Termal Analiz</h2>
+        <p>ANSYS Mechanical · ANSYS Workbench</p>
+        <ul>
+          <li>Statik, doğrusal olmayan kontak ve termal gerilme analizleri</li>
+          <li>Modal/harmonik titreşim, yorulma ömrü (fatigue) doğrulaması</li>
+          <li>Güvenlik katsayısı korumalı topoloji ve kütle optimizasyonu</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>CFD Akışkanlar Dinamiği</h2>
+        <p>ANSYS Fluent · ANSYS CFX</p>
+        <ul>
+          <li>İç/dış aerodinamik, türbomakine, pompa/fan akış simülasyonları</li>
+          <li>Isı değiştirici ve eşlenik ısı transferi (CHT) ısıl yönetimi</li>
+          <li>Mesh bağımsızlık, y+ kontrolü ve basınç kaybı optimizasyonu</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Mühendislik Yazılımı &amp; CAD API</h2>
+        <p>Python · C# · SOLIDWORKS / NX / CATIA API</p>
+        <ul>
+          <li>Parametrik montaj konfigüratörleri ve otomatik BOM aktarımı</li>
+          <li>Tekrarlayan teknik resim ve hesaplama otomasyon araçları</li>
+          <li>Mühendislik veri panelleri ve kurumsal web yazılımları</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="sec-title">2. HİZMET VERİLEN SEKTÖRLER &amp; STANDART TESLİMAT PAKETLERİ</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Sektör / Alan</th>
+            <th>Tipik Mühendislik Kapsamı</th>
+            <th>Teslimat Formatları</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Savunma &amp; Havacılık</strong></td>
+            <td>Yüksek devirli rotor/türbin FEA-Termal, yapısal braket topoloji optimizasyonu</td>
+            <td>STEP, Parasolid, CATPart, ANSYS Raporu</td>
+          </tr>
+          <tr>
+            <td><strong>Otomotiv &amp; E-Mobilite</strong></td>
+            <td>Batarya/elektronik soğutma (CHT), şasi mukavemet ve modal titreşim</td>
+            <td>STEP, NX PRT, SLDPRT, ISO/GD&amp;T PDF</td>
+          </tr>
+          <tr>
+            <td><strong>Enerji &amp; Türbomakine</strong></td>
+            <td>Isı değiştirici manifold CFD, basınç kaybı azaltımı, çok fazlı akış</td>
+            <td>Revize CAD, Akış Görselleri, CFD Raporu</td>
+          </tr>
+          <tr>
+            <td><strong>Endüstriyel Makine</strong></td>
+            <td>Büyük montaj tasarımı, otomatik BOM &amp; konfigüratör CAD API eklentileri</td>
+            <td>Native CAD, DWG, C#/Python Kaynak Kod</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sec-title">3. ÇALIŞMA SÜRECİ &amp; BİLGİ GÜVENLİĞİ</div>
+    <div class="grid-2">
+      <section class="card">
+        <h2>4 Adımda Mühendislik Teslimatı</h2>
+        <ul>
+          <li><strong>01 · NDA &amp; Veri Alımı:</strong> Gizlilik sözleşmesi ve teknik isterlerin netleştirilmesi</li>
+          <li><strong>02 · Modelleme &amp; Mesh:</strong> CAD hazırlığı, sınır koşulları ve mesh kalitesi doğrulaması</li>
+          <li><strong>03 · Çözüm &amp; Revizyon:</strong> Kalıntı yakınsaması (&lt; 1e-6) ve tasarım iyileştirme döngüleri</li>
+          <li><strong>04 · Paket Teslimi:</strong> Revize 3D CAD, teknik resimler ve detaylı mühendislik raporu</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>Gizlilik (NDA) &amp; Veri Koruma</h2>
+        <ul>
+          <li>İlk dosya paylaşımı öncesinde karşılıklı Mutual NDA uygulanır</li>
+          <li>Müşteri CAD/CAE verileri üçüncü taraf imalatçılarla paylaşılmaz</li>
+          <li>Proje sonunda müşteri talebi üzerine çalışma dosyaları kalıcı silinir</li>
+          <li>6698 sayılı KVKK kapsamına tam uyumlu iletişim süreçleri</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="sheet-footer">
+      <span>© 2026 ECHYB Mühendislik &amp; Yazılım · Tüm hakları saklıdır.</span>
+      <span>Teklif ve NDA için: <a href="mailto:echyb@echyb.com">echyb@echyb.com</a> · <a href="https://echyb.com">echyb.com</a></span>
+    </footer>
+  </article>
+
+  <script>
+    const btn = document.getElementById('btnPrint');
+    if (btn) btn.addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>
